@@ -19,6 +19,14 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        //
+        \Illuminate\Pagination\Paginator::useTailwind();
+
+        \Illuminate\Support\Facades\Gate::before(function ($user, $ability) {
+            return $user->isSuperAdmin() || $user->hasPermission($ability) ? true : null;
+        });
+
+        \Illuminate\Support\Facades\View::composer('*', function ($view) {
+            $view->with('siteSettings', \App\Models\Setting::allCached());
+        });
     }
 }

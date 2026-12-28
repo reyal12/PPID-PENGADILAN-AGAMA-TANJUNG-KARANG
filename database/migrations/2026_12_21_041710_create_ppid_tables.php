@@ -26,8 +26,8 @@ return new class extends Migration
         });
 
         Schema::create('peran_hak_akses', function (Blueprint $table) {
-            $table->foreignId('permission_id')->constrained()->cascadeOnDelete();
-            $table->foreignId('role_id')->constrained()->cascadeOnDelete();
+            $table->foreignId('permission_id')->constrained('hak_akses')->cascadeOnDelete();
+            $table->foreignId('role_id')->constrained('peran')->cascadeOnDelete();
             $table->primary(['permission_id', 'role_id']);
         });
 
