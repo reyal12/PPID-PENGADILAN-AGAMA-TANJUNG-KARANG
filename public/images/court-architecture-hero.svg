@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none" role="img" aria-label="Ilustrasi Arsitektur Peradilan - Placeholder Foto Gedung Resmi">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="800" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1F3A"/>
+      <stop offset="65%" stop-color="#143663"/>
+      <stop offset="100%" stop-color="#1B5496"/>
+    </linearGradient>
+    <linearGradient id="accentGold" x1="160" y1="150" x2="640" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B88A2E" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#CFA349" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#B88A2E" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="20" fill="url(#sky)"/>
+  <circle cx="670" cy="95" r="140" fill="#2568B5" fill-opacity="0.18"/>
+  <circle cx="130" cy="430" r="170" fill="#071426" fill-opacity="0.28"/>
+  <!-- Architectural Pediment -->
+  <polygon points="400,98 635,186 165,186" fill="#0F2A4D" stroke="#CFA349" stroke-width="2.5"/>
+  <polygon points="400,118 590,180 210,180" fill="#164070" fill-opacity="0.55"/>
+  <circle cx="400" cy="154" r="16" stroke="#CFA349" stroke-width="2" fill="#0B1F3A"/>
+  <!-- Entablature -->
+  <rect x="145" y="186" width="510" height="22" rx="3" fill="#183F70" stroke="#CFA349" stroke-opacity="0.7" stroke-width="1.5"/>
+  <rect x="160" y="208" width="480" height="4" fill="url(#accentGold)"/>
+  <!-- Main Building Body -->
+  <rect x="175" y="212" width="450" height="196" fill="#0D2545" stroke="#2D5A8E" stroke-width="1.5"/>
+  <!-- Classical Columns -->
+  <g fill="#E6EEF8" fill-opacity="0.92">
+    <rect x="208" y="218" width="24" height="184" rx="2"/>
+    <rect x="278" y="218" width="24" height="184" rx="2"/>
+    <rect x="348" y="218" width="24" height="184" rx="2"/>
+    <rect x="428" y="218" width="24" height="184" rx="2"/>
+    <rect x="498" y="218" width="24" height="184" rx="2"/>
+    <rect x="568" y="218" width="24" height="184" rx="2"/>
+  </g>
+  <!-- Center Portal -->
+  <rect x="380" y="294" width="40" height="108" rx="20" fill="#071426" stroke="#CFA349" stroke-width="2"/>
+  <!-- Steps -->
+  <rect x="140" y="408" width="520" height="14" rx="2" fill="#CBD5E1" fill-opacity="0.88"/>
+  <rect x="115" y="422" width="570" height="16" rx="2" fill="#94A3B8" fill-opacity="0.78"/>
+  <rect x="90" y="438" width="620" height="18" rx="3" fill="#64748B" fill-opacity="0.55"/>
+  <!-- Clean institutional caption badge -->
+  <rect x="190" y="472" width="420" height="28" rx="14" fill="#071426" fill-opacity="0.7" stroke="#CFA349" stroke-opacity="0.45"/>
+  <text x="400" y="490" text-anchor="middle" fill="#E2E8F0" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.4">PENGADILAN AGAMA TANJUNG KARANG KELAS IA</text>
+</svg>
